@@ -323,7 +323,7 @@
                 "open_issues": 246,
                 "owner": "greymass",
                 "repo": "anchor",
-                "stars": 589,
+                "stars": 588,
                 "topics": [
                   "authenticator",
                   "eos",
@@ -993,7 +993,7 @@
                 "open_issues": 0,
                 "owner": "OracleChain",
                 "repo": "EOSBenchTool",
-                "stars": 34,
+                "stars": 32,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:23:14.439Z"
@@ -1323,7 +1323,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T09:28:36.864Z",
+    "last_updated": "2026-11-29T09:29:33.128Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of EOS Ecosystem by SuperONE.",
