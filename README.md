@@ -2,7 +2,7 @@
 
 A curated list of EOS Ecosystem by [SuperONE](https://superone.io).
 
-[![](https://camo.githubusercontent.com/13c4e50d88df7178ae1882a203ed57b641674f94/68747470733a2f2f63646e2e7261776769742e636f6d2f73696e647265736f726875732f617765736f6d652f643733303566333864323966656437386661383536353265336136336531353464643865383832392f6d656469612f62616467652e737667)](https://github.com/sindresorhus/awesome) ⭐ 544,636 | 🐛 103 | 📅 2026-09-02
+[![](https://camo.githubusercontent.com/13c4e50d88df7178ae1882a203ed57b641674f94/68747470733a2f2f63646e2e7261776769742e636f6d2f73696e647265736f726875732f617765736f6d652f643733303566333864323966656437386661383536353265336136336531353464643865383832392f6d656469612f62616467652e737667)](https://github.com/sindresorhus/awesome) ⭐ 545,176 | 🐛 103 | 📅 2026-09-02
 [![](https://camo.githubusercontent.com/cb8cb80af654f3dae14a4aa62e44bf62f16953d6/68747470733a2f2f6a617977636a6c6f76652e6769746875622e696f2f73622f6c616e672f6368696e6573652e737667)](README.md)
 [![](https://camo.githubusercontent.com/15a53d5ec5d896319068168a27da0203156bbdb9/68747470733a2f2f6a617977636a6c6f76652e6769746875622e696f2f73622f6c616e672f656e676c6973682e737667)](README-en.md)
 
@@ -159,8 +159,8 @@ EOS 资源汇总。提交 PR 参考 [contributing](contributing.md)，提交 iss
 ## 文档
 
 * <https://github.com/EOSIO/eos/wiki> ⚠️ Archived，官方 Wiki
-* <https://github.com/EOSIO/Documentation> ⭐ 2,027 | 🐛 82 | 📅 2022-09-21，EOSIO Documents
-* [TechnicalWhitePaper.md](https://github.com/EOSIO/Documentation/blob/master/zh-CN/TechnicalWhitePaper.md) ⭐ 2,027 | 🐛 82 | 📅 2022-09-21，技术白皮书
+* <https://github.com/EOSIO/Documentation> ⭐ 2,027 | 🐛 83 | 📅 2022-09-21，EOSIO Documents
+* [TechnicalWhitePaper.md](https://github.com/EOSIO/Documentation/blob/master/zh-CN/TechnicalWhitePaper.md) ⭐ 2,027 | 🐛 83 | 📅 2022-09-21，技术白皮书
 * <https://github.com/EOS-Nation/Awesome-EOS> ⚠️ Archived，by EOS Nation
 * <https://github.com/EOS-Mainnet/Community-Launch-Docs> ⭐ 19 | 🐛 1 | 📅 2018-06-12，Community-Launch-Docs，by EOS-Mainnet
 * <https://eosio.github.io/eos>，EOS 官方文档
@@ -255,7 +255,7 @@ EOS 资源汇总。提交 PR 参考 [contributing](contributing.md)，提交 iss
 ### 下载
 
 * <https://github.com/EOSIO/eos/releases> ⚠️ Archived，EOSIO 官方版本
-* [EOS.IO Technical White Paper v2](https://github.com/EOSIO/Documentation/blob/master/TechnicalWhitePaper.md) ⭐ 2,027 | 🐛 82 | 📅 2022-09-21，EOS 白皮书
+* [EOS.IO Technical White Paper v2](https://github.com/EOSIO/Documentation/blob/master/TechnicalWhitePaper.md) ⭐ 2,027 | 🐛 83 | 📅 2022-09-21，EOS 白皮书
 * <https://github.com/EOS-Mainnet/eos/releases> ⭐ 173 | 🐛 3 | 🌐 C++ | 📅 2019-11-05，EOS-Mainnet 社区维护版本
 
 ### 视频
@@ -312,7 +312,7 @@ EOS 资源汇总。提交 PR 参考 [contributing](contributing.md)，提交 iss
 * <https://github.com/OracleChain/EOSBenchTool> ⭐ 32 | 🐛 0 | 🌐 C++ | 📅 2018-09-27，EOS 性能测试工具
 * <https://github.com/wangweiX/eosram-trading-robot> ⭐ 29 | 🐛 0 | 🌐 JavaScript | 📅 2022-02-05，EOS RAM 交易机器人
 * <https://github.com/ukarlsson/eos-clion-example> ⭐ 23 | 🐛 1 | 🌐 CMake | 📅 2018-04-23，使用 CLion 的示例代码
-* <https://github.com/eosdetroit/bp-playbook> ⭐ 7 | 🐛 0 | 🌐 Shell | 📅 2018-06-02, Ansible playbook to dynamically deploy Dockerized nodeos
+* <https://github.com/eosdetroit/bp-playbook> ⭐ 6 | 🐛 0 | 🌐 Shell | 📅 2018-06-02, Ansible playbook to dynamically deploy Dockerized nodeos
 * <https://github.com/eoseoul/eos-ramcost> ⭐ 6 | 🐛 0 | 🌐 C++ | 📅 2022-03-13, Adjusting supply of a token and connector balance of bancor during final phase of boot
 * <https://github.com/activeeos/eos-helm> ⭐ 5 | 🐛 0 | 🌐 Smarty | 📅 2018-06-09，Kubernetes Helm charts for the EOS smart contracts platform
 * [eosDataConditionSearch](https://github.com/OracleChain/eosDataConditionSearch) ⭐ 3 | 🐛 0 | 🌐 Java | 📅 2018-06-28
@@ -455,4 +455,4 @@ SuperONE, robin
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
